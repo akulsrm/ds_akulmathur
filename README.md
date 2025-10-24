@@ -54,14 +54,23 @@ ds\_/
 
 * Pandas: For data loading, cleaning, and manipulation.
 
-
-
 * gdown: To download datasets from Google Drive.
-
-
 
 * Matplotlib \& Seaborn: For data visualization.
 
-
-
 * os: To create directories.
+
+  # Data Science Assignment Submission
+
+## 1. Google Colab Notebook
+The complete analysis can be viewed in the Google Colab notebook:
+
+https://colab.research.google.com/drive/1EhH7GtIlDzU-FNB7qIDyyqmh0aDcd3SN?usp=sharing
+
+
+## 2. Project Repository
+This repository contains all required project files:
+- `notebook_1.ipynb`
+- `ds_report.pdf`
+- `outputs/` (Contains all PNG charts)
+- `csv_files/` (Contains the raw data)
